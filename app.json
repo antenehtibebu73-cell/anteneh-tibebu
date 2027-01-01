@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "LEVELUP LIFE",
+    "slug": "levelup-life-",
+    "owner": "anteneeh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090b12",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.leveluplife.app"
+    },
+    "android": {
+      "package": "com.leveluplife.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#090b12"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "da7e5ec5-6dba-43ec-95d5-d2c61085300b"
+      }
+    }
+  }
+}
